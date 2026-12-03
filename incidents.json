@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-03T01:03:00.017Z",
-  "active_count": 0,
+  "generated_at": "2026-12-03T01:29:36.945Z",
+  "active_count": 1,
   "incidents": [
+    {
+      "id": "db:2026-12-03T01:03:00.837Z",
+      "service": "db",
+      "label": "Database",
+      "severity": "minor",
+      "started_at": "2026-12-03T01:03:00.837Z",
+      "resolved_at": null,
+      "status": "ongoing",
+      "duration_min": null,
+      "peak_latency_ms": 940
+    },
     {
       "id": "scribe:2026-12-02T15:54:08.521Z",
       "service": "scribe",
