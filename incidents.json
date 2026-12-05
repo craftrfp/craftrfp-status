@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-05T21:56:10.343Z",
-  "active_count": 0,
+  "generated_at": "2026-12-05T22:10:14.138Z",
+  "active_count": 1,
   "incidents": [
+    {
+      "id": "scribe:2026-12-05T21:56:10.343Z",
+      "service": "scribe",
+      "label": "AI Scribe",
+      "severity": "major",
+      "started_at": "2026-12-05T21:56:10.343Z",
+      "resolved_at": null,
+      "status": "ongoing",
+      "duration_min": null,
+      "peak_latency_ms": 0
+    },
     {
       "id": "scribe:2026-12-05T19:31:36.394Z",
       "service": "scribe",
