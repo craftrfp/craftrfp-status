@@ -2,11 +2,6 @@
   "service": "db",
   "daily": [
     {
-      "date": "2026-09-07",
-      "status": "degraded",
-      "uptime_pct": 83.33
-    },
-    {
       "date": "2026-09-08",
       "status": "up",
       "uptime_pct": 100
@@ -450,6 +445,11 @@
       "date": "2026-12-05",
       "status": "degraded",
       "uptime_pct": 98.51
+    },
+    {
+      "date": "2026-12-06",
+      "status": "up",
+      "uptime_pct": 100
     }
   ]
 }
