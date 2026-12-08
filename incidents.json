@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T14:46:47.700Z",
-  "active_count": 1,
+  "generated_at": "2026-12-08T14:55:42.169Z",
+  "active_count": 0,
   "incidents": [
     {
       "id": "scribe:2026-12-08T14:37:45.914Z",
@@ -8,10 +8,23 @@
       "label": "AI Scribe",
       "severity": "minor",
       "started_at": "2026-12-08T14:37:45.914Z",
-      "resolved_at": null,
-      "status": "ongoing",
-      "duration_min": null,
-      "peak_latency_ms": 9441
+      "resolved_at": "2026-12-08T14:55:45.217Z",
+      "status": "resolved",
+      "duration_min": 18,
+      "peak_latency_ms": 9441,
+      "narrative_source": "template",
+      "updates": [
+        {
+          "at": "2026-12-08T14:37:45.914Z",
+          "state": "identified",
+          "text": "AI Scribe was running slower than normal (checks failing, latency peaked at 9441 ms)."
+        },
+        {
+          "at": "2026-12-08T14:55:45.217Z",
+          "state": "resolved",
+          "text": "AI Scribe recovered automatically after 18 min. No action needed from users."
+        }
+      ]
     },
     {
       "id": "scribe:2026-12-08T13:35:20.382Z",
