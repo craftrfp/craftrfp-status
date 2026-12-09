@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T22:08:44.224Z",
+  "generated_at": "2026-12-09T22:19:07.365Z",
   "services": {
     "marketing": {
       "status": "down",
       "latency_ms": 0,
-      "checked_at": "2026-12-09T22:08:44.224Z",
+      "checked_at": "2026-12-09T22:19:07.365Z",
       "maintenance": true,
       "uptime_24h": 0,
       "uptime_90d": 0
@@ -12,37 +12,37 @@
     "api": {
       "status": "up",
       "latency_ms": 0,
-      "checked_at": "2026-12-09T22:08:44.560Z",
+      "checked_at": "2026-12-09T22:19:08.788Z",
       "uptime_24h": 100,
       "uptime_90d": 99.99
     },
     "db": {
       "status": "down",
-      "latency_ms": 59,
-      "checked_at": "2026-12-09T22:08:45.737Z",
-      "uptime_24h": 26.09,
+      "latency_ms": 47,
+      "checked_at": "2026-12-09T22:19:07.633Z",
+      "uptime_24h": 25.22,
       "uptime_90d": 96.13
     },
     "scribe": {
       "status": "down",
-      "latency_ms": 96,
-      "checked_at": "2026-12-09T22:08:45.823Z",
+      "latency_ms": 103,
+      "checked_at": "2026-12-09T22:19:08.871Z",
       "uptime_24h": 11.3,
       "uptime_90d": 93.72
     },
     "exports": {
       "status": "up",
-      "latency_ms": 254,
-      "checked_at": "2026-12-09T22:08:45.613Z",
+      "latency_ms": 307,
+      "checked_at": "2026-12-09T22:19:09.678Z",
       "uptime_24h": 100,
       "uptime_90d": 100
     },
     "auth": {
       "status": "down",
-      "latency_ms": 57,
-      "checked_at": "2026-12-09T22:08:45.714Z",
-      "uptime_24h": 28.7,
-      "uptime_90d": 98.91
+      "latency_ms": 10,
+      "checked_at": "2026-12-09T22:19:07.716Z",
+      "uptime_24h": 27.83,
+      "uptime_90d": 98.9
     }
   }
 }
