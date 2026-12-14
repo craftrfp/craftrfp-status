@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:16:47.105Z",
+  "generated_at": "2026-12-14T16:30:35.949Z",
   "active_count": 3,
   "incidents": [
     {
@@ -2576,30 +2576,6 @@
           "at": "2026-09-17T02:30:54.242Z",
           "state": "resolved",
           "text": "Database recovered automatically after 42 min. No action needed from users."
-        }
-      ]
-    },
-    {
-      "id": "db:2026-09-15T15:53:11.133Z",
-      "service": "db",
-      "label": "Database",
-      "severity": "minor",
-      "started_at": "2026-09-15T15:53:11.133Z",
-      "resolved_at": "2026-09-15T16:27:02.936Z",
-      "status": "resolved",
-      "duration_min": 34,
-      "peak_latency_ms": 1124,
-      "narrative_source": "template",
-      "updates": [
-        {
-          "at": "2026-09-15T15:53:11.133Z",
-          "state": "identified",
-          "text": "Database was running slower than normal (checks failing, latency peaked at 1124 ms)."
-        },
-        {
-          "at": "2026-09-15T16:27:02.936Z",
-          "state": "resolved",
-          "text": "Database recovered automatically after 34 min. No action needed from users."
         }
       ]
     }
