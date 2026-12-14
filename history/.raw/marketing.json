@@ -2,12 +2,6 @@
   "service": "marketing",
   "checks": [
     {
-      "checked_at": "2026-09-14T07:05:08.909Z",
-      "status": "down",
-      "latency_ms": 0,
-      "maintenance": true
-    },
-    {
       "checked_at": "2026-09-14T07:33:33.810Z",
       "status": "down",
       "latency_ms": 0,
@@ -57849,6 +57843,12 @@
     },
     {
       "checked_at": "2026-12-14T06:34:47.736Z",
+      "status": "down",
+      "latency_ms": 0,
+      "maintenance": true
+    },
+    {
+      "checked_at": "2026-12-14T07:05:13.514Z",
       "status": "down",
       "latency_ms": 0,
       "maintenance": true
