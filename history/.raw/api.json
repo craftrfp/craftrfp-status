@@ -2,11 +2,6 @@
   "service": "api",
   "checks": [
     {
-      "checked_at": "2026-09-18T15:27:28.292Z",
-      "status": "down",
-      "latency_ms": null
-    },
-    {
       "checked_at": "2026-09-18T15:40:04.970Z",
       "status": "up",
       "latency_ms": 0
@@ -48848,6 +48843,11 @@
     },
     {
       "checked_at": "2026-12-18T15:20:16.258Z",
+      "status": "up",
+      "latency_ms": 0
+    },
+    {
+      "checked_at": "2026-12-18T15:29:12.795Z",
       "status": "up",
       "latency_ms": 0
     }
