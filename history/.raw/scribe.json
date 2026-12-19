@@ -2,11 +2,6 @@
   "service": "scribe",
   "checks": [
     {
-      "checked_at": "2026-09-19T02:32:57.387Z",
-      "status": "up",
-      "latency_ms": 732
-    },
-    {
       "checked_at": "2026-09-19T02:46:24.022Z",
       "status": "up",
       "latency_ms": 993
@@ -48925,6 +48920,11 @@
       "checked_at": "2026-12-19T02:25:19.373Z",
       "status": "down",
       "latency_ms": 99
+    },
+    {
+      "checked_at": "2026-12-19T02:35:46.518Z",
+      "status": "down",
+      "latency_ms": 84
     }
   ]
 }
