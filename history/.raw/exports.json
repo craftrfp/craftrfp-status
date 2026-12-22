@@ -2,11 +2,6 @@
   "service": "exports",
   "checks": [
     {
-      "checked_at": "2026-09-22T23:49:19.931Z",
-      "status": "up",
-      "latency_ms": 256
-    },
-    {
       "checked_at": "2026-09-22T23:58:16.989Z",
       "status": "up",
       "latency_ms": 264
@@ -49610,6 +49605,11 @@
       "checked_at": "2026-12-22T23:41:04.530Z",
       "status": "up",
       "latency_ms": 50
+    },
+    {
+      "checked_at": "2026-12-22T23:50:02.674Z",
+      "status": "up",
+      "latency_ms": 191
     }
   ]
 }
