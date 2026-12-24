@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:49:46.651Z",
+  "generated_at": "2026-12-24T09:58:35.914Z",
   "active_count": 3,
   "incidents": [
     {
@@ -2384,30 +2384,6 @@
           "at": "2026-09-28T16:21:13.788Z",
           "state": "resolved",
           "text": "Database recovered automatically after 1 h 17 m. No action needed from users."
-        }
-      ]
-    },
-    {
-      "id": "scribe:2026-09-25T09:23:13.020Z",
-      "service": "scribe",
-      "label": "AI Scribe",
-      "severity": "major",
-      "started_at": "2026-09-25T09:23:13.020Z",
-      "resolved_at": "2026-09-25T09:57:47.182Z",
-      "status": "resolved",
-      "duration_min": 35,
-      "peak_latency_ms": 4784,
-      "narrative_source": "template",
-      "updates": [
-        {
-          "at": "2026-09-25T09:23:13.020Z",
-          "state": "identified",
-          "text": "AI Scribe was unreachable (checks failing, latency peaked at 4784 ms)."
-        },
-        {
-          "at": "2026-09-25T09:57:47.182Z",
-          "state": "resolved",
-          "text": "AI Scribe recovered automatically after 35 min. No action needed from users."
         }
       ]
     }
