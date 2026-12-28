@@ -2,11 +2,6 @@
   "service": "db",
   "checks": [
     {
-      "checked_at": "2026-09-28T02:05:44.008Z",
-      "status": "up",
-      "latency_ms": 169
-    },
-    {
       "checked_at": "2026-09-28T02:41:18.980Z",
       "status": "up",
       "latency_ms": 173
@@ -50695,6 +50690,11 @@
       "checked_at": "2026-12-28T01:52:48.190Z",
       "status": "down",
       "latency_ms": 58
+    },
+    {
+      "checked_at": "2026-12-28T02:05:54.808Z",
+      "status": "down",
+      "latency_ms": 53
     }
   ]
 }
